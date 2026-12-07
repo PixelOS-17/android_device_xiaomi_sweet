@@ -4,11 +4,6 @@
     "target_path": "device/xiaomi/sm6150-common"
   },
   {
-    "repository": "beet-stuffs/hardware_dolby",
-    "target_path": "hardware/dolby",
-    "branch": "seventeen-hidl"
-  },
-  {
     "remote": "gitlab",
     "repository": "NoPrincessHere/proprietary_vendor_miuicamera-sweet",
     "target_path": "vendor/miuicamera-sweet"
