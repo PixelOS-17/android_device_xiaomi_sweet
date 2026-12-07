@@ -4,9 +4,9 @@
     "target_path": "device/xiaomi/sm6150-common"
   },
   {
-    "remote": "gitlab",
-    "repository": "NoPrincessHere/proprietary_vendor_oneplus_dolby",
-    "target_path": "vendor/oneplus/dolby"
+    "repository": "beet-stuffs/hardware_dolby",
+    "target_path": "hardware/dolby",
+    "branch": "seventeen-hidl"
   },
   {
     "remote": "gitlab",
