@@ -14,4 +14,8 @@
     <string-array name="config_oemFastChargerStatusPaths" translatable="false">
          <item>/sys/class/power_supply/bms/fastcharge_mode;1</item>
     </string-array>
+
+    <!-- Whether the notification shade and Quick Settings bounce when a swipe or an
+         overscroll settles. When false, they settle without bouncing. -->
+    <bool name="config_enableShadeBounce">false</bool>
 </resources>
